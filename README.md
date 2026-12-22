@@ -8,7 +8,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sam0024&label=Profile%20views&color=0e75b6&style=flat" alt="sam0024" /> </p>
 
 <p align="left"> 
-  <a href="https://www.instagram.com/sam_ihazzz_/" target="blank">
+  <a href="[https://www.instagram.com/sam_ihazzz_/](https://www.instagram.com/zzcuit/)" target="blank">
     <img src="https://img.shields.io/badge/follow-sam_ihazzz_-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="sam_ihazzz_" />
   </a> 
 </p>
