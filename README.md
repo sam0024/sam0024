@@ -9,7 +9,7 @@
 
 <p align="left"> 
   <a href="https://www.instagram.com/zzcuit/" target="blank">
-    <img src="https://img.shields.io/badge/follow-sam_ihazzz_-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="sam_ihazzz_" />
+    <img src="https://img.shields.io/badge/follow-zzcuit-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="zzcuit" />
   </a> 
 </p>
 <!-- <p align="left"> <a href="https://twitter.com/samislam0024" target="blank"><img src="https://img.shields.io/twitter/follow/samislam0024?logo=twitter&style=for-the-badge" alt="samislam0024" /></a> </p>-->
